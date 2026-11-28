@@ -1,0 +1,28 @@
+name: tanglaw_reserve
+description: NTC Campus Facility Reservation Mobile Application
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/ntc.jpg
+    - assets/images/lecture_hall.jpg
+    - assets/images/social_hall.jpg
+    - assets/images/sports_studio.jpg
+    - assets/images/laboratory_room.jpg
+    - assets/images/library.jpg
+    - assets/images/conference_room.jpg
